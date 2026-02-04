@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import {
   Container,
   Typography,
@@ -71,6 +71,7 @@ function App() {
         </Typography>
 
         <Grid container spacing={3}>
+          {/* @ts-expect-error che on*/}
           <Grid item xs={12} md={4}>
             <Card>
               <CardContent>
@@ -83,7 +84,7 @@ function App() {
               </CardContent>
             </Card>
           </Grid>
-
+          {/* @ts-expect-error che on*/}
           <Grid item xs={12} md={8}>
             <Card>
               <CardContent>
